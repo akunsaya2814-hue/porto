@@ -1,0 +1,2002 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        // Immediate theme initialization to prevent flash
+        (function () {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            // Also set on body as soon as it's available
+            const observer = new MutationObserver(() => {
+                if (document.body) {
+                    document.body.setAttribute('data-theme', savedTheme);
+                    observer.disconnect();
+                }
+            });
+            observer.observe(document.documentElement, { childList: true });
+        })();
+    </script>
+
+    <!-- Primary Meta Tags -->
+    <title>M. Naufal Zamani | Data Analyst & Geospasial Specialist - Portfolio</title>
+    <meta name="title" content="M. Naufal Zamani | Data Analyst & Geospasial Specialist - Portfolio">
+    <meta name="description"
+        content="Fresh Graduate Electrical Engineer with experience in IoT, power systems, automation, control & instrument maintenance, and web development.">
+    <meta name="keywords"
+        content="M. Naufal Zamani, Statistika, Data Analysis, GIS, Geospasial, BMKG, Universitas Islam Indonesia">
+    <meta name="author" content="M. Naufal Zamani">
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="Indonesian">
+
+    <!-- Geo Tags -->
+    <meta name="geo.region" content="ID-NB">
+    <meta name="geo.placename" content="Lombok Timur">
+    <meta name="geo.position" content="-8.6500;116.5333">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:url" content="https://jwfathoni.web.id/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="M. Naufal Zamani | Data Analyst & Geospasial Specialist - Portfolio">
+    <meta property="og:description"
+        content="Fresh Graduate Electrical Engineer with experience in IoT, power systems, automation, control & instrument maintenance, and web development.">
+    <meta property="og:image" content="https://jwfathoni.web.id/image/ogimage.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="M. Naufal Zamani">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="twitter:domain" content="jwfathoni.web.id">
+    <meta property="twitter:url" content="https://jwfathoni.web.id/">
+    <meta name="twitter:title" content="M. Naufal Zamani | Data Analyst & Geospasial Specialist - Portfolio">
+    <meta name="twitter:description"
+        content="Fresh Graduate Electrical Engineer with experience in IoT, power systems, automation, control & instrument maintenance, and web development.">
+    <meta name="twitter:image" content="https://jwfathoni.web.id/image/ogimage.jpg">
+    <meta name="twitter:image:alt" content="M. Naufal Zamani">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://jwfathoni.web.id">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="image/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="image/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="image/favicon/favicon-16x16.png">
+    <link rel="manifest" href="image/favicon/site.webmanifest">
+
+    <!-- Preconnect to external domains -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+
+    <!-- Preload critical resources -->
+    <link rel="preload" href="neo-styles.css" as="style">
+    <link rel="preload"
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&family=Caveat:wght@400;700&display=swap"
+        as="style">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="neo-styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+        media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </noscript>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=Space+Mono:wght@400;700&family=Caveat:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <!-- External JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- Structured Data / JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "M. Naufal Zamani",
+      "url": "https://fathonijoniwijaya.github.io",
+      "jobTitle": "Data Analyst & Geospasial Specialist",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lombok Timur",
+        "addressRegion": "Nusa Tenggara Barat",
+        "addressCountry": "Indonesia"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "M. Naufal Zamani"
+      },
+      "knowsAbout": ["Sistem Listrik", "IoT", "Sistem Kontrol", "Desain Grafis", "Troubleshooting"],
+      "sameAs": [
+        "mailto:fathonijoniwijaya@gmail.com"
+      ]
+    }
+    </script>
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-overlay">
+        <div class="loader-shapes">
+            <!-- Shape 1: Power Icon (Lightning) -->
+            <div class="loader-shape-svg loader-shape-1">
+                <svg width="80" height="80" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="6" y="6" width="88" height="88" rx="8" fill="#ffd93d" stroke="#000" stroke-width="4" />
+                    <rect x="3" y="3" width="88" height="88" rx="8" fill="#ffd93d" stroke="#000" stroke-width="4" />
+                    <path d="M55 20 L30 60 L45 60 L40 85 L70 45 L50 45 Z" fill="#fff" stroke="#000" stroke-width="4"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+
+            <!-- Shape 2: IoT Icon (Network/Signal) -->
+            <div class="loader-shape-svg loader-shape-2">
+                <svg width="80" height="80" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="6" y="6" width="88" height="88" rx="8" fill="#66d9ef" stroke="#000" stroke-width="4" />
+                    <rect x="3" y="3" width="88" height="88" rx="8" fill="#66d9ef" stroke="#000" stroke-width="4" />
+                    <circle cx="50" cy="50" r="10" fill="#fff" stroke="#000" stroke-width="4" />
+                    <path d="M30 50 A 20 20 0 0 1 70 50" fill="none" stroke="#000" stroke-width="4"
+                        stroke-linecap="round" />
+                    <path d="M20 40 A 35 35 0 0 1 80 40" fill="none" stroke="#000" stroke-width="4"
+                        stroke-linecap="round" />
+                </svg>
+            </div>
+
+            <!-- Shape 3: Microchip Icon (Tech) -->
+            <div class="loader-shape-svg loader-shape-3">
+                <svg width="80" height="80" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="6" y="6" width="88" height="88" rx="8" fill="#a8e6cf" stroke="#000" stroke-width="4" />
+                    <rect x="3" y="3" width="88" height="88" rx="8" fill="#a8e6cf" stroke="#000" stroke-width="4" />
+                    <rect x="30" y="30" width="40" height="40" rx="3" fill="#fff" stroke="#000" stroke-width="4" />
+                    <line x1="20" y1="40" x2="30" y2="40" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                    <line x1="20" y1="60" x2="30" y2="60" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                    <line x1="70" y1="40" x2="80" y2="40" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                    <line x1="70" y1="60" x2="80" y2="60" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                    <line x1="40" y1="20" x2="40" y2="30" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                    <line x1="60" y1="20" x2="60" y2="30" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                    <line x1="40" y1="70" x2="40" y2="80" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                    <line x1="60" y1="70" x2="60" y2="80" stroke="#000" stroke-width="4" stroke-linecap="round" />
+                </svg>
+            </div>
+
+            <!-- Shape 4: Terminal Icon -->
+            <div class="loader-shape-svg loader-shape-4">
+                <svg width="80" height="80" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="6" y="6" width="88" height="88" rx="8" fill="#1e1e2e" stroke="#000" stroke-width="4" />
+                    <rect x="3" y="3" width="88" height="88" rx="8" fill="#1e1e2e" stroke="#000" stroke-width="4" />
+                    <!-- Top bar -->
+                    <rect x="3" y="3" width="88" height="18" rx="8" fill="#2d2d42" stroke="#000" stroke-width="4" />
+                    <!-- Dot buttons -->
+                    <circle cx="18" cy="12" r="4" fill="#ff5f57" />
+                    <circle cx="32" cy="12" r="4" fill="#febc2e" />
+                    <circle cx="46" cy="12" r="4" fill="#28c840" />
+                    <!-- Prompt arrow -->
+                    <path d="M18 48 L32 55 L18 62" stroke="#28c840" stroke-width="5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <!-- Cursor line -->
+                    <line x1="38" y1="55" x2="68" y2="55" stroke="#66d9ef" stroke-width="5" stroke-linecap="round" />
+                    <!-- Second line -->
+                    <line x1="18" y1="75" x2="55" y2="75" stroke="#a8e6cf" stroke-width="4" stroke-linecap="round" />
+                </svg>
+            </div>
+
+            <!-- Shape 5: Code Tag Icon -->
+            <div class="loader-shape-svg loader-shape-5">
+                <svg width="80" height="80" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="6" y="6" width="88" height="88" rx="8" fill="#ff79c6" stroke="#000" stroke-width="4" />
+                    <rect x="3" y="3" width="88" height="88" rx="8" fill="#ff79c6" stroke="#000" stroke-width="4" />
+                    <!-- < -->
+                    <path d="M30 38 L15 50 L30 62" stroke="#fff" stroke-width="7" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <!-- > -->
+                    <path d="M70 38 L85 50 L70 62" stroke="#fff" stroke-width="7" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                    <!-- / -->
+                    <line x1="58" y1="30" x2="42" y2="70" stroke="#ffd93d" stroke-width="7" stroke-linecap="round" />
+                </svg>
+            </div>
+        </div>
+        <div class="loader-wrapper" id="loader-wrapper"></div>
+        <script>
+            (function () {
+                const lang = localStorage.getItem('portfolio_language') || 'id';
+                const wrapper = document.getElementById('loader-wrapper');
+                const text = lang === 'en' ? 'WELCOME' : 'SELAMAT DATANG';
+                const colors = ['var(--cyan)', 'var(--pink)', 'var(--accent)', 'var(--yellow)'];
+                let html = '';
+                let colorIndex = 0;
+                let delay = 0.1;
+                for (let i = 0; i < text.length; i++) {
+                    const char = text[i];
+                    if (char === ' ') {
+                        html += '<div class="loader-space"></div>';
+                    } else {
+                        const bg = colors[colorIndex % colors.length];
+                        html += '<div class="loader-letter" style="background: ' + bg + '; animation-delay: ' + delay.toFixed(1) + 's">' + char + '</div>';
+                        colorIndex++;
+                        delay += 0.1;
+                    }
+                }
+                wrapper.innerHTML = html;
+            })();
+        </script>
+        <p class="creator-label" data-i18n="loader-label">Ke Portofolio Saya</p>
+        <div class="loader-progress-bar">
+            <div class="loader-progress-fill"></div>
+        </div>
+    </div>
+
+    <div class="page-wrapper">
+        <div class="progress-bar-container">
+            <div class="progress-bar-fill"></div>
+            <div class="progress-hand" id="progress-hand"><i class="fas fa-pen"></i></div>
+            <div class="progress-checkpoints-vertical">
+                <div class="checkpoint" data-section="hero">
+                    <div class="checkpoint-dot"></div>
+
+                </div>
+                <div class="checkpoint" data-section="about">
+                    <div class="checkpoint-dot"></div>
+
+                </div>
+                <div class="checkpoint" data-section="experience">
+                    <div class="checkpoint-dot"></div>
+
+                </div>
+                <div class="checkpoint" data-section="skills">
+                    <div class="checkpoint-dot"></div>
+
+                </div>
+                <div class="checkpoint" data-section="contact">
+                    <div class="checkpoint-dot"></div>
+
+                </div>
+            </div>
+        </div>
+        <nav class="navbar">
+            <div class="nav-content">
+                <!-- Language Switcher replacing JWF brand -->
+                <div class="lang-switch" id="lang-toggle">
+                    <span class="lang-id active">ID</span>
+                    <span class="lang-divider">|</span>
+                    <span class="lang-en">EN</span>
+                </div>
+
+                <div class="nav-right">
+                    <a href="#hero" class="nav-link" data-i18n="nav-home">Halaman Utama</a>
+                    <a href="#about" class="nav-link" data-i18n="nav-about">Ringkasan</a>
+                    <a href="#experience" class="nav-link" data-i18n="nav-experience">Pengalaman</a>
+                    <a href="#skills" class="nav-link" data-i18n="nav-skills">Keterampilan</a>
+                    <a href="#projects" class="nav-link" data-i18n="nav-projects">Proyek</a>
+                    <a href="#contact" class="nav-cta" data-i18n="nav-contact">Hubungi Saya!</a>
+
+                    <button id="theme-toggle" class="theme-toggle-nav" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+            </div>
+        </nav>
+
+        <section class="hero" id="hero">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <p class="hero-greeting" id="hero-greeting" data-i18n="hero-greeting">Halo! 👋</p>
+                    <h1 class="hero-name" data-i18n="hero-name">Saya M. Naufal Zamani.</h1>
+                    <p class="hero-description" data-i18n="hero-desc">
+                        Lulusan Statistika Universitas Islam Indonesia dengan minat pada analisis risiko, data spasial,
+                        dan data analitik. Berpengalaman dalam pemrosesan dan visualisasi data menggunakan Excel, R, QGIS,
+                        dan Python. Telah magang di BMKG dan menjadi asisten praktikum. Berkontribusi pada analitik dan
+                        pengambilan keputusan berbasis data.
+                    </p>
+                    <div class="hero-social-wrapper">
+                        <div class="hero-social">
+                            <a href="mailto:naufal.zamani28@gmail.com" class="social-btn">
+                                <i class="fas fa-envelope"></i>
+                                <div class="social-btn-text">
+                                    <span class="text-default">naufal.zamani28@gmail.com</span>
+                                    <span class="text-hover" data-i18n="lets-connect">Mari Terhubung!</span>
+                                </div>
+                            </a>
+                            <a href="https://wa.me/6287859130568" target="_blank" class="social-btn">
+                                <i class="fab fa-whatsapp"></i>
+                                <div class="social-btn-text">
+                                    <span class="text-default">+6287859130568</span>
+                                    <span class="text-hover" data-i18n="lets-connect">Mari Terhubung!</span>
+                                </div>
+                            </a>
+                            <br>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-image-wrapper">
+                        <div class="tape-sticker"></div>
+                        <img src="image/avatar.JPG" alt="M. Naufal Zamani" class="hero-photo" width="400"
+                            height="400" fetchpriority="high">
+                        <div class="deco-code">
+                            <svg width="100" height="100" viewBox="0 0 100 100" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="6" width="88" height="88" rx="8" fill="#66d9ef" stroke="#000"
+                                    stroke-width="4" />
+                                <rect x="3" y="3" width="88" height="88" rx="8" fill="#66d9ef" stroke="#000"
+                                    stroke-width="4" />
+                                <path d="M35 40 L20 50 L35 60" stroke="#000" stroke-width="5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <path d="M65 40 L80 50 L65 60" stroke="#000" stroke-width="5" stroke-linecap="round"
+                                    stroke-linejoin="round" />
+                                <line x1="55" y1="35" x2="45" y2="65" stroke="#000" stroke-width="5"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="deco-terminal">
+                            <svg width="100" height="100" viewBox="0 0 100 100" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="6" width="88" height="88" rx="8" fill="#ffd93d" stroke="#000"
+                                    stroke-width="4" />
+                                <rect x="3" y="3" width="88" height="88" rx="8" fill="#ffd93d" stroke="#000"
+                                    stroke-width="4" />
+                                <rect x="30" y="30" width="40" height="40" rx="3" fill="#fff" stroke="#000"
+                                    stroke-width="4" />
+                                <line x1="20" y1="40" x2="30" y2="40" stroke="#000" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <line x1="20" y1="60" x2="30" y2="60" stroke="#000" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <line x1="70" y1="40" x2="80" y2="40" stroke="#000" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <line x1="70" y1="60" x2="80" y2="60" stroke="#000" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <line x1="40" y1="20" x2="40" y2="30" stroke="#000" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <line x1="60" y1="20" x2="60" y2="30" stroke="#000" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <line x1="40" y1="70" x2="40" y2="80" stroke="#000" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <line x1="60" y1="70" x2="60" y2="80" stroke="#000" stroke-width="4"
+                                    stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <div class="deco-floppy">
+                            <svg width="100" height="100" viewBox="0 0 100 100" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="6" width="88" height="88" rx="8" fill="#a8e6cf" stroke="#000"
+                                    stroke-width="4" />
+                                <rect x="3" y="3" width="88" height="88" rx="8" fill="#a8e6cf" stroke="#000"
+                                    stroke-width="4" />
+                                <path d="M55 20 L30 60 L45 60 L40 85 L70 45 L50 45 Z" fill="#fff" stroke="#000"
+                                    stroke-width="4" stroke-linejoin="round" />
+                            </svg>
+                        </div>
+                        <div class="deco-label">
+                            <div class="deco-label-text">
+                                <span class="text-default" data-i18n="deco-elec">Statistika</span>
+                                <span class="text-hover" data-i18n="deco-udayana">Universitas Udayana</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="tech-badges">
+                <span class="tech-badge"><i class="fas fa-chart-bar"></i> <span data-i18n="badge-stats">Statistika
+                        & Data Analysis</span></span>
+                <span class="tech-badge"><i class="fas fa-map"></i> <span
+                        data-i18n="badge-gis">GIS & Geospasial</span></span>
+                <span class="tech-badge"><i class="fas fa-cloud"></i> <span data-i18n="badge-climate">Data Klimatologi</span></span>
+                <span class="tech-badge"><i class="fab fa-r-project"></i> <span
+                        data-i18n="badge-r">Pemrograman R</span></span>
+                <span class="tech-badge"><i class="fab fa-python"></i> <span data-i18n="badge-python">Python</span></span>
+                <span class="tech-badge"><i class="fas fa-file-spreadsheet"></i> <span data-i18n="badge-excel">Excel
+                        Advanced</span></span>
+                <span class="tech-badge"><i class="fas fa-cube"></i> <span data-i18n="badge-viz">Data Visualization</span></span>
+                <span class="tech-badge"><i class="fas fa-language"></i> <span
+                        data-i18n="badge-english">Bahasa Inggris</span></span>
+            </div>
+        </section>
+
+        <div class="paper-tear paper-tear-top">
+            <svg width="100%" height="30" viewBox="0 0 1440 30" preserveAspectRatio="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M0,0 L0,15 Q10,5 20,15 T40,15 Q50,5 60,15 T80,15 Q90,20 100,15 T120,15 Q130,10 140,15 T160,15 Q170,5 180,15 T200,15 Q210,20 220,15 T240,15 Q250,8 260,15 T280,15 Q290,18 300,15 T320,15 Q330,5 340,15 T360,15 Q370,12 380,15 T400,15 Q410,20 420,15 T440,15 Q450,6 460,15 T480,15 Q490,16 500,15 T520,15 Q530,8 540,15 T560,15 Q570,20 580,15 T600,15 Q610,10 620,15 T640,15 Q650,5 660,15 T680,15 Q690,18 700,15 T720,15 Q730,12 740,15 T760,15 Q770,7 780,15 T800,15 Q810,20 820,15 T840,15 Q850,9 860,15 T880,15 Q890,14 900,15 T920,15 Q930,6 940,15 T960,15 Q970,19 980,15 T1000,15 Q1010,11 1020,15 T1040,15 Q1050,5 1060,15 T1080,15 Q1090,17 1100,15 T1120,15 Q1130,8 1140,15 T1160,15 Q1170,13 1180,15 T1200,15 Q1210,20 1220,15 T1240,15 Q1250,7 1260,15 T1280,15 Q1290,16 1300,15 T1320,15 Q1330,10 1340,15 T1360,15 Q1370,5 1380,15 T1400,15 Q1410,18 1420,15 T1440,15 L1440,0 Z"
+                    fill="#ffffff" stroke="none" />
+                <path
+                    d="M0,30 L0,15 Q10,5 20,15 T40,15 Q50,5 60,15 T80,15 Q90,20 100,15 T120,15 Q130,10 140,15 T160,15 Q170,5 180,15 T200,15 Q210,20 220,15 T240,15 Q250,8 260,15 T280,15 Q290,18 300,15 T320,15 Q330,5 340,15 T360,15 Q370,12 380,15 T400,15 Q410,20 420,15 T440,15 Q450,6 460,15 T480,15 Q490,16 500,15 T520,15 Q530,8 540,15 T560,15 Q570,20 580,15 T600,15 Q610,10 620,15 T640,15 Q650,5 660,15 T680,15 Q690,18 700,15 T720,15 Q730,12 740,15 T760,15 Q770,7 780,15 T800,15 Q810,20 820,15 T840,15 Q850,9 860,15 T880,15 Q890,14 900,15 T920,15 Q930,6 940,15 T960,15 Q970,19 980,15 T1000,15 Q1010,11 1020,15 T1040,15 Q1050,5 1060,15 T1080,15 Q1090,17 1100,15 T1120,15 Q1130,8 1140,15 T1160,15 Q1170,13 1180,15 T1200,15 Q1210,20 1220,15 T1240,15 Q1250,7 1260,15 T1280,15 Q1290,16 1300,15 T1320,15 Q1330,10 1340,15 T1360,15 Q1370,5 1380,15 T1400,15 Q1410,18 1420,15 T1440,15 L1440,30 Z"
+                    fill="#d0d0d0" stroke="none" />
+                <path
+                    d="M0,15 Q10,5 20,15 T40,15 Q50,5 60,15 T80,15 Q90,20 100,15 T120,15 Q130,10 140,15 T160,15 Q170,5 180,15 T200,15 Q210,20 220,15 T240,15 Q250,8 260,15 T280,15 Q290,18 300,15 T320,15 Q330,5 340,15 T360,15 Q370,12 380,15 T400,15 Q410,20 420,15 T440,15 Q450,6 460,15 T480,15 Q490,16 500,15 T520,15 Q530,8 540,15 T560,15 Q570,20 580,15 T600,15 Q610,10 620,15 T640,15 Q650,5 660,15 T680,15 Q690,18 700,15 T720,15 Q730,12 740,15 T760,15 Q770,7 780,15 T800,15 Q810,20 820,15 T840,15 Q850,9 860,15 T880,15 Q890,14 900,15 T920,15 Q930,6 940,15 T960,15 Q970,19 980,15 T1000,15 Q1010,11 1020,15 T1040,15 Q1050,5 1060,15 T1080,15 Q1090,17 1100,15 T1120,15 Q1130,8 1140,15 T1160,15 Q1170,13 1180,15 T1200,15 Q1210,20 1220,15 T1240,15 Q1250,7 1260,15 T1280,15 Q1290,16 1300,15 T1320,15 Q1330,10 1340,15 T1360,15 Q1370,5 1380,15 T1400,15 Q1410,18 1420,15 T1440,15"
+                    fill="none" stroke="var(--border)" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+
+        <div class="page-gap"></div>
+
+        <div class="paper-tear paper-tear-bottom">
+            <svg width="100%" height="30" viewBox="0 0 1440 30" preserveAspectRatio="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M0,0 L0,15 Q10,5 20,15 T40,15 Q50,5 60,15 T80,15 Q90,20 100,15 T120,15 Q130,10 140,15 T160,15 Q170,5 180,15 T200,15 Q210,20 220,15 T240,15 Q250,8 260,15 T280,15 Q290,18 300,15 T320,15 Q330,5 340,15 T360,15 Q370,12 380,15 T400,15 Q410,20 420,15 T440,15 Q450,6 460,15 T480,15 Q490,16 500,15 T520,15 Q530,8 540,15 T560,15 Q570,20 580,15 T600,15 Q610,10 620,15 T640,15 Q650,5 660,15 T680,15 Q690,18 700,15 T720,15 Q730,12 740,15 T760,15 Q770,7 780,15 T800,15 Q810,20 820,15 T840,15 Q850,9 860,15 T880,15 Q890,14 900,15 T920,15 Q930,6 940,15 T960,15 Q970,19 980,15 T1000,15 Q1010,11 1020,15 T1040,15 Q1050,5 1060,15 T1080,15 Q1090,17 1100,15 T1120,15 Q1130,8 1140,15 T1160,15 Q1170,13 1180,15 T1200,15 Q1210,20 1220,15 T1240,15 Q1250,7 1260,15 T1280,15 Q1290,16 1300,15 T1320,15 Q1330,10 1340,15 T1360,15 Q1370,5 1380,15 T1400,15 Q1410,18 1420,15 T1440,15 L1440,0 Z"
+                    fill="#d0d0d0" stroke="none" />
+                <path
+                    d="M0,30 L0,15 Q10,5 20,15 T40,15 Q50,5 60,15 T80,15 Q90,20 100,15 T120,15 Q130,10 140,15 T160,15 Q170,5 180,15 T200,15 Q210,20 220,15 T240,15 Q250,8 260,15 T280,15 Q290,18 300,15 T320,15 Q330,5 340,15 T360,15 Q370,12 380,15 T400,15 Q410,20 420,15 T440,15 Q450,6 460,15 T480,15 Q490,16 500,15 T520,15 Q530,8 540,15 T560,15 Q570,20 580,15 T600,15 Q610,10 620,15 T640,15 Q650,5 660,15 T680,15 Q690,18 700,15 T720,15 Q730,12 740,15 T760,15 Q770,7 780,15 T800,15 Q810,20 820,15 T840,15 Q850,9 860,15 T880,15 Q890,14 900,15 T920,15 Q930,6 940,15 T960,15 Q970,19 980,15 T1000,15 Q1010,11 1020,15 T1040,15 Q1050,5 1060,15 T1080,15 Q1090,17 1100,15 T1120,15 Q1130,8 1140,15 T1160,15 Q1170,13 1180,15 T1200,15 Q1210,20 1220,15 T1240,15 Q1250,7 1260,15 T1280,15 Q1290,16 1300,15 T1320,15 Q1330,10 1340,15 T1360,15 Q1370,5 1380,15 T1400,15 Q1410,18 1420,15 T1440,15 L1440,30 Z"
+                    fill="#ffffff" stroke="none" />
+                <path
+                    d="M0,15 Q10,5 20,15 T40,15 Q50,5 60,15 T80,15 Q90,20 100,15 T120,15 Q130,10 140,15 T160,15 Q170,5 180,15 T200,15 Q210,20 220,15 T240,15 Q250,8 260,15 T280,15 Q290,18 300,15 T320,15 Q330,5 340,15 T360,15 Q370,12 380,15 T400,15 Q410,20 420,15 T440,15 Q450,6 460,15 T480,15 Q490,16 500,15 T520,15 Q530,8 540,15 T560,15 Q570,20 580,15 T600,15 Q610,10 620,15 T640,15 Q650,5 660,15 T680,15 Q690,18 700,15 T720,15 Q730,12 740,15 T760,15 Q770,7 780,15 T800,15 Q810,20 820,15 T840,15 Q850,9 860,15 T880,15 Q890,14 900,15 T920,15 Q930,6 940,15 T960,15 Q970,19 980,15 T1000,15 Q1010,11 1020,15 T1040,15 Q1050,5 1060,15 T1080,15 Q1090,17 1100,15 T1120,15 Q1130,8 1140,15 T1160,15 Q1170,13 1180,15 T1200,15 Q1210,20 1220,15 T1240,15 Q1250,7 1260,15 T1280,15 Q1290,16 1300,15 T1320,15 Q1330,10 1340,15 T1360,15 Q1370,5 1380,15 T1400,15 Q1410,18 1420,15 T1440,15"
+                    fill="none" stroke="var(--border)" stroke-width="2.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+
+        <div class="tear-tape-sticker"></div>
+
+        <div class="container">
+
+            <section class="section" id="about">
+                <h2 class="section-title" data-i18n="sec-about">RINGKASAN</h2>
+                <div class="card">
+                    <p class="text">
+                        <span data-i18n="about-p1-1">Lulusan</span> <span class="highlight highlight-yellow"
+                            data-i18n="about-p1-h1">Statistika</span> <span data-i18n="about-p1-2">dari Universitas Islam Indonesia dengan fokus pada</span> <span
+                            class="highlight highlight-pink" data-i18n="about-p1-h2">analisis risiko dan data geospasial</span>
+                        <span data-i18n="about-p1-3">. Memiliki pengalaman magang di BMKG dan menjadi asisten praktikum QGIS.</span>
+                    </p>
+                    <p class="text">
+                        <span data-i18n="about-p2-1">Berpengalaman dalam</span> <span
+                            class="highlight highlight-cyan" data-i18n="about-p2-h1">pemrosesan dan visualisasi data</span>
+                        <span data-i18n="about-p2-2">menggunakan</span>
+                        <span class="highlight highlight-green" data-i18n="about-p2-h2">Excel, R, QGIS, dan Python</span><span data-i18n="about-p2-3">. Tertarik pada
+                            analitik data dan pengambilan keputusan berbasis data. Berkomitmen mengembangkan karier di bidang</span>
+                        <span class="highlight highlight-yellow" data-i18n="about-p2-h3">data science dan geospasial
+                            analysis</span>
+                        <span data-i18n="about-p2-4">untuk mendukung penelitian dan pengambilan keputusan yang lebih baik.</span>
+                    </p>
+                </div>
+            </section>
+
+            <section class="section journey-section" id="experience">
+                <h2 class="section-title-center" data-i18n="sec-experience">Pengalaman</h2>
+                <div class="journey-container">
+                    <div class="journey-timeline">
+                        <h3 class="timeline-header" data-i18n="timeline-title">Linimasa Pengalaman</h3>
+                        <div class="timeline-list">
+                            <div class="timeline-item-flat" id="exp-1" data-country="NTB">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content-flat">
+                                    <h4 class="timeline-title" data-i18n="exp1-title">Internship - BMKG Lombok Barat, NTB</h4>
+                                    <p class="timeline-date">Jul 2023 - Sep 2023</p>
+                                    <p class="timeline-description" data-i18n="exp1-desc">
+                                        Mengolah data iklim harian (suhu, hujan, kelembapan) dengan menggunakan Excel dan R.
+                                        Membuat peta spasial dan grafik tren menggunakan QGIS untuk analisis iklim. Mendukung tim
+                                        dalam membuat laporan iklim bulanan untuk berbagai stakeholder.
+                                    </p>
+                                    <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Lombok Barat, NTB</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item-flat" id="exp-2" data-country="Yogyakarta">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-content-flat">
+                                    <h4 class="timeline-title" data-i18n="exp2-title">Asisten Praktikum QGIS - UII</h4>
+                                    <p class="timeline-date" data-i18n="exp2-date">Feb 2023 - Des 2023</p>
+                                    <p class="timeline-description" data-i18n="exp2-desc">
+                                        Membimbing mahasiswa dalam pembelajaran pertemuan bencana dan analisis data geospasial.
+                                        Menyusun modul tutorial QGIS untuk analisis geografis kompleks. Berperan dalam pelatihan
+                                        internal untuk mahasiswa baru di Laboratorium Statistik & Geospasial.
+                                    </p>
+                                    <p class="timeline-location"><i class="fas fa-map-marker-alt"></i> Yogyakarta</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="journey-timeline-back">
+                        <svg class="treasure-map-svg" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Aged paper background -->
+                            <rect width="400" height="600" fill="#f4e7d7" />
+
+                            <!-- Compass Rose -->
+                            <g transform="translate(320, 80)">
+                                <circle cx="0" cy="0" r="35" fill="none" stroke="#8B4513" stroke-width="2" />
+                                <circle cx="0" cy="0" r="30" fill="none" stroke="#8B4513" stroke-width="1" />
+                                <!-- N -->
+                                <polygon points="0,-30 5,-10 -5,-10" fill="#D2691E" />
+                                <!-- S -->
+                                <polygon points="0,30 5,10 -5,10" fill="#8B4513" />
+                                <!-- E -->
+                                <polygon points="30,0 10,5 10,-5" fill="#8B4513" />
+                                <!-- W -->
+                                <polygon points="-30,0 -10,5 -10,-5" fill="#8B4513" />
+                                <text x="0" y="-40" text-anchor="middle" font-size="16" font-weight="bold"
+                                    fill="#8B4513">N</text>
+                            </g>
+
+                            <!-- Indonesia Shape Background (Simplified) -->
+                            <g fill="#A0ceb5" stroke="#8B4513" stroke-width="1.5" opacity="0.6">
+                                <!-- Sumatra -->
+                                <path d="M 40,150 Q 80,180 120,280 Q 90,300 60,200 Z" />
+                                <!-- Java -->
+                                <path d="M 120,380 Q 180,390 280,410 Q 250,430 140,410 Z" />
+                                <!-- Kalimantan -->
+                                <path d="M 150,220 Q 200,200 240,260 Q 180,300 150,220 Z" />
+                                <!-- Sulawesi -->
+                                <path d="M 260,220 Q 290,200 320,260 Q 290,290 260,250 Z" />
+                                <!-- Bali & Nusa Tenggara -->
+                                <path d="M 290,400 Q 320,405 380,410 Q 340,420 290,415 Z" />
+                                <!-- Papua -->
+                                <path d="M 340,280 Q 390,280 430,340 Q 370,360 340,320 Z" />
+                            </g>
+
+                            <!-- Dotted path route: Aceh -> Lombok -> Bali -->
+                            <!-- Coordinates: Aceh (40,150), Lombok (340,410), Bali (300,405) -->
+                            <path d="M 45,160 Q 150,250 340,410 T 300,405" stroke="#D2691E" stroke-width="3" fill="none"
+                                stroke-dasharray="8,8" stroke-linecap="round" />
+
+                            <!-- Location markers -->
+                            <!-- (Magang) Aceh -->
+                            <circle cx="45" cy="160" r="8" fill="#8B4513" stroke="#654321" stroke-width="2" />
+                            <text x="45" y="145" text-anchor="middle" font-size="12" font-weight="bold"
+                                fill="#8B4513">Aceh</text>
+
+                            <!-- (Teknisi) Lombok -->
+                            <circle cx="340" cy="410" r="8" fill="#8B4513" stroke="#654321" stroke-width="2" />
+                            <text x="340" y="430" text-anchor="middle" font-size="12" font-weight="bold"
+                                fill="#8B4513">Lombok</text>
+
+                            <!-- (Kuliah & Capstone) Bali -->
+                            <circle cx="300" cy="405" r="8" fill="#8B4513" stroke="#654321" stroke-width="2" />
+                            <text x="300" y="390" text-anchor="middle" font-size="12" font-weight="bold"
+                                fill="#8B4513">Bali</text>
+
+                            <!-- X marks the latest spot (Bali) -->
+                            <g transform="translate(300, 405)">
+                                <circle cx="0" cy="0" r="25" fill="#FFD700" opacity="0.3" />
+                                <line x1="-15" y1="-15" x2="15" y2="15" stroke="#DC143C" stroke-width="4"
+                                    stroke-linecap="round" />
+                                <line x1="15" y1="-15" x2="-15" y2="15" stroke="#DC143C" stroke-width="4"
+                                    stroke-linecap="round" />
+                            </g>
+                        </svg>
+                    </div>
+                    <div class="journey-map-container">
+                        <div id="journey-map"></div>
+                        <svg class="map-overlay-lines" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse">
+                                    <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#000" stroke-width="2"
+                                        opacity="0.8" />
+                                </pattern>
+                                <pattern id="scratches" width="200" height="200" patternUnits="userSpaceOnUse">
+                                    <line x1="10" y1="20" x2="60" y2="25" stroke="#000" stroke-width="2"
+                                        opacity="0.7" />
+                                    <line x1="100" y1="50" x2="180" y2="48" stroke="#000" stroke-width="1.5"
+                                        opacity="0.6" />
+                                    <line x1="30" y1="120" x2="90" y2="115" stroke="#000" stroke-width="2"
+                                        opacity="0.7" />
+                                    <line x1="140" y1="160" x2="195" y2="165" stroke="#000" stroke-width="1.5"
+                                        opacity="0.6" />
+                                    <line x1="5" y1="180" x2="45" y2="175" stroke="#000" stroke-width="1.5"
+                                        opacity="0.6" />
+                                </pattern>
+                            </defs>
+                            <rect width="100%" height="100%" fill="url(#grid)" />
+                            <rect width="100%" height="100%" fill="url(#scratches)" />
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="skills">
+                <h2 class="section-title" data-i18n="sec-skills">KETERAMPILAN</h2>
+
+                <div class="skills-grid-modern">
+                    <!-- Teknik Elektro & Sistem Tenaga -->
+                    <div class="skill-box">
+                        <div class="skill-box-header">
+                            <i class="fas fa-chart-bar skill-icon-large"></i>
+                            <h3 class="skill-box-title">Statistika & Analisis Data</h3>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag"><i class="fas fa-calculator"></i> Analisis Deskriptif & Inferensial</span>
+                            <span class="tag"><i class="fas fa-arrows-alt-h"></i> Korelasi Silang</span>
+                            <span class="tag"><i class="fas fa-shield-alt"></i> Manajemen Risiko</span>
+                            <span class="tag"><i class="fas fa-chart-line"></i> Statistik Terapan</span>
+                            <span class="tag"><i class="fas fa-code"></i> Data Processing</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Programming -->
+                    <div class="skill-box">
+                        <div class="skill-box-header">
+                            <i class="fas fa-code skill-icon-large"></i>
+                            <h3 class="skill-box-title">Tools & Programming</h3>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag"><i class="fab fa-r-project"></i> R & RStudio</span>
+                            <span class="tag"><i class="fab fa-python"></i> Python</span>
+                            <span class="tag"><i class="fas fa-map"></i> QGIS</span>
+                            <span class="tag"><i class="fas fa-file-spreadsheet"></i> Excel</span>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skill-box">
+                        <div class="skill-box-header">
+                            <i class="fas fa-handshake skill-icon-large"></i>
+                            <h3 class="skill-box-title">Soft Skills</h3>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag"><i class="fas fa-language"></i> Bahasa Inggris (Menengah)</span>
+                            <span class="tag"><i class="fas fa-pen-fancy"></i> Penulisan Laporan</span>
+                            <span class="tag"><i class="fas fa-comments"></i> Komunikasi Kolaborasi</span>
+                        </div>
+                    </div>
+
+                    <!-- Geospasial & Iklim -->
+                    <div class="skill-box">
+                        <div class="skill-box-header">
+                            <i class="fas fa-globe skill-icon-large"></i>
+                            <h3 class="skill-box-title">Geospasial & Iklim</h3>
+                        </div>
+                        <div class="tech-tags">
+                            <span class="tag"><i class="fas fa-map-marked-alt"></i> Analisis Spasial</span>
+                            <span class="tag"><i class="fas fa-cloud"></i> Data Klimatologi</span>
+                            <span class="tag"><i class="fas fa-layer-group"></i> Remote Sensing</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="projects">
+                <h2 class="section-title" data-i18n="sec-projects">PROJECT & PENGALAMAN</h2>
+                <div class="skills-grid-modern" style="margin-top: 30px;">
+
+                    <!-- Project: Analisis Spasial Cuaca -->
+                    <div class="skill-box highlight-box" style="grid-column: 1 / -1;">
+                        <div class="skill-box-header">
+                            <i class="fas fa-map-marked-alt skill-icon-large"></i>
+                            <h3 class="skill-box-title">Analisis Spasial Cuaca dengan GIS</h3>
+                        </div>
+                        <p style="font-size: 0.95rem; margin-top: 5px;">
+                            Menganalisis data cuaca menggunakan QGIS dan R untuk menggambarkan tren spasial. Proyek ini melibatkan pemrosesan data iklim 
+                            harian dari berbagai stasiun meteorologi untuk mengidentifikasi pola cuaca dan anomali.
+                        </p>
+                        <div class="tech-tags" style="margin-top: 15px;">
+                            <span class="tag"><i class="fas fa-cloud"></i> Data Klimatologi</span>
+                            <span class="tag"><i class="fas fa-map"></i> QGIS</span>
+                            <span class="tag"><i class="fab fa-r-project"></i> R & RStudio</span>
+                            <span class="tag"><i class="fas fa-chart-line"></i> Data Visualization</span>
+                            <span class="tag"><i class="fas fa-file-spreadsheet"></i> Excel Analysis</span>
+                        </div>
+                    </div>
+
+                    <!-- Project: Data Processing -->
+                    <div class="skill-box highlight-box" style="grid-column: 1 / -1;">
+                        <div class="skill-box-header">
+                            <i class="fas fa-database skill-icon-large"></i>
+                            <h3 class="skill-box-title">Data Processing & Visualization</h3>
+                        </div>
+                        <p style="font-size: 0.95rem; margin-top: 5px;">
+                            Mengolah dan memvisualisasikan data meteorologi untuk keperluan laporan dan analisis. Menciptakan pembacaan data yang mudah dipahami 
+                            melalui grafik dan peta tematik menggunakan Excel dan QGIS.
+                        </p>
+                        <div class="tech-tags" style="margin-top: 15px;">
+                            <span class="tag"><i class="fas fa-flask"></i> Statistical Analysis</span>
+                            <span class="tag"><i class="fab fa-python"></i> Python</span>
+                            <span class="tag"><i class="fas fa-file-spreadsheet"></i> Excel</span>
+                            <span class="tag"><i class="fas fa-pen-fancy"></i> Technical Report Writing</span>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="section section-compact" id="capstone">
+                <div class="creator-showcase">
+                    <p class="creator-label">Tugas Akhir (Skripsi)</p>
+                    <div class="creator-project" style="margin-bottom: 15px; align-items: center;">
+                        <svg width="70" height="70" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
+                            style="margin-right: 18px; flex-shrink:0;">
+                            <!-- Weather station pole -->
+                            <rect x="45" y="50" width="10" height="40" fill="#333" stroke="#000" stroke-width="2" />
+                            <!-- Data collection device -->
+                            <rect x="35" y="35" width="30" height="20" rx="5" fill="#4a90e2" stroke="#000" stroke-width="2" />
+                            <!-- Antenna -->
+                            <g>
+                                <line x1="50" y1="35" x2="50" y2="20" stroke="#666" stroke-width="3" stroke-linecap="round" />
+                                <circle cx="50" cy="18" r="3" fill="#ff6b6b" />
+                            </g>
+                            <!-- Signal lines -->
+                            <path d="M55 32 Q70 20 75 10" stroke="#4a90e2" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.7" />
+                            <!-- Base -->
+                            <ellipse cx="50" cy="90" rx="18" ry="6" fill="#999" stroke="#000" stroke-width="2" />
+                        </svg>
+                        <span class="creator-name"
+                            style="font-size: 1.1rem; line-height: 1.4; text-align: center; max-width: 90%;">Lulusan Statistika Universitas Islam Indonesia dengan fokus pada analisis data spasial dan klimatologi.</span>
+                    </div>
+                    <p class="creator-tagline" style="margin-bottom: 20px; font-size: 0.9rem;">
+                        Status: Lulus 2025, menunggu wisuda. IPK dan prestasi akademik memuaskan.
+                    </p>
+                    <div class="tech-tags" style="justify-content: center;">
+                        <span class="tag"><i class="fab fa-r-project"></i> R Programming</span>
+                        <span class="tag"><i class="fab fa-python"></i> Python</span>
+                        <span class="tag"><i class="fas fa-map"></i> QGIS</span>
+                        <span class="tag"><i class="fas fa-file-spreadsheet"></i> Excel Advanced</span>
+                        <span class="tag"><i class="fas fa-chart-bar"></i> Data Analysis</span>
+                        <span class="tag"><i class="fas fa-cloud"></i> Climatology</span>
+                        <span class="tag"><i class="fas fa-map-marked-alt"></i> Geospatial</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section education-languages-section">
+                <div class="education-languages-grid">
+                    <div class="education-column">
+                        <h2 class="section-title" data-i18n="sec-education">PENDIDIKAN</h2>
+                        <div class="card education-card">
+                            <div class="education-header">
+                                <div>
+                                    <h3 class="education-title" data-i18n="edu1-degree">S1 Statistika</h3>
+                                    <p class="education-school" data-i18n="deco-udayana">Universitas Islam Indonesia</p>
+                                    <p style="font-size: 0.9em; margin-top: 5px;" data-i18n="edu1-gpa">Status: Lulus, menunggu wisuda</p>
+                                </div>
+                                <span class="badge">2021 - 2025</span>
+                            </div>
+                            <p class="education-location"><i class="fas fa-map-marker-alt"></i> Yogyakarta</p>
+                        </div>
+                        <div class="card education-card education-card-secondary">
+                            <div class="education-header">
+                                <div>
+                                    <h3 class="education-title" data-i18n="edu2-major">MAS NW Kembang Kerang</h3>
+                                    <p class="education-school">Lulus dengan predikat baik</p>
+                                </div>
+                                <span class="badge">2018 - 2021</span>
+                            </div>
+                            <p class="education-location"><i class="fas fa-map-marker-alt"></i> Lombok Timur, NTB</p>
+                        </div>
+                    </div>
+                    <div class="languages-column">
+                        <h2 class="section-title" data-i18n="sec-onduty">AKTIVITAS</h2>
+                        <div class="card languages-card">
+
+                            <!-- Static Grid Background -->
+                            <svg width="100%" height="100%"
+                                style="position: absolute; top: 0; left: 0; pointer-events: none;"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <defs>
+                                    <pattern id="cardGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+                                        <path d="M 20 0 L 0 0 0 20" fill="none" stroke="var(--border)" stroke-width="1"
+                                            opacity="0.1" />
+                                    </pattern>
+                                </defs>
+                                <rect width="100%" height="100%" fill="url(#cardGrid)" />
+                            </svg>
+
+                            <div class="character-container" style="z-index: 1;">
+                                <!-- Enhanced Neo-Brutalist Typist SVG -->
+                                <svg width="300" height="300" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg"
+                                    style="overflow: visible;">
+
+                                    <!-- Floating Background Geometry -->
+                                    <g class="char-bg-shape" style="animation-delay: 0s;">
+                                        <rect x="15" y="15" width="25" height="25" fill="var(--cyan)"
+                                            stroke="var(--border)" stroke-width="2" />
+                                    </g>
+                                    <g class="char-bg-shape" style="animation-delay: -2s;">
+                                        <circle cx="100" cy="30" r="12" fill="var(--pink)" stroke="var(--border)"
+                                            stroke-width="2" />
+                                    </g>
+                                    <g class="char-bg-shape" style="animation-delay: -4s;">
+                                        <polygon points="90,80 110,95 85,105" fill="var(--accent)"
+                                            stroke="var(--border)" stroke-width="2" />
+                                    </g>
+
+                                    <!-- Desk & Gear (Background Layer) -->
+                                    <path d="M5,100 L115,100 L120,115 L0,115 Z" fill="#d0d0d0" stroke="var(--border)"
+                                        stroke-width="2.5" stroke-linejoin="round" />
+                                    <path d="M5,100 L115,100" fill="none" stroke="var(--border)" stroke-width="2.5" />
+                                    <!-- Books / Server Box on desk -->
+                                    <rect x="85" y="80" width="25" height="20" rx="2" fill="var(--cyan)"
+                                        stroke="var(--border)" stroke-width="2" />
+                                    <rect x="88" y="74" width="19" height="6" fill="var(--white)" stroke="var(--border)"
+                                        stroke-width="2" />
+                                    <rect x="91" y="68" width="13" height="6" fill="var(--pink)" stroke="var(--border)"
+                                        stroke-width="2" />
+
+                                    <!-- Floating Code Particles (Spawning from laptop) -->
+                                    <g transform="translate(60, 60)"
+                                        style="font-family:'Space Mono', monospace; font-weight: bold; font-size: 8px; fill: var(--border);">
+                                        <text x="0" y="0" class="char-particle"
+                                            style="--x-dist: -30px; --rot: -20deg; --dur: 2.5s; --del: 0s;">&lt;/&gt;</text>
+                                        <text x="0" y="0" class="char-particle"
+                                            style="--x-dist: 10px; --rot: 15deg; --dur: 3s; --del: 0.8s; fill: var(--pink);">{
+                                            }</text>
+                                        <text x="0" y="0" class="char-particle"
+                                            style="--x-dist: -15px; --rot: 40deg; --dur: 2s; --del: 1.5s; fill: var(--cyan);">#</text>
+                                        <text x="0" y="0" class="char-particle"
+                                            style="--x-dist: 25px; --rot: -10deg; --dur: 3.5s; --del: 2s;">*</text>
+                                        <text x="0" y="0" class="char-particle"
+                                            style="--x-dist: 5px; --rot: 5deg; --dur: 2.2s; --del: 2.8s; fill: var(--yellow);">;</text>
+                                    </g>
+
+                                    <!-- Laptop Screen Back Glow -->
+                                    <polygon points="15,75 60,75 75,40 25,40" fill="var(--cyan)" opacity="0.15"
+                                        class="char-screen-glow" />
+
+                                    <!-- Character (Mid Layer) -->
+
+                                    <!-- Crossed Legs -->
+                                    <g>
+                                        <!-- Left Leg -->
+                                        <path d="M60,85 C45,100 25,98 35,85 C45,70 60,85 60,85 Z" fill="var(--accent)"
+                                            stroke="var(--border)" stroke-width="2" stroke-linejoin="round" />
+                                        <!-- Right Leg -->
+                                        <path d="M60,85 C75,100 95,98 85,85 C75,70 60,85 60,85 Z" fill="#6bcda9"
+                                            stroke="var(--border)" stroke-width="2" stroke-linejoin="round" />
+                                        <!-- Sneakers -->
+                                        <rect x="22" y="88" width="16" height="8" rx="4" fill="var(--white)"
+                                            stroke="var(--border)" stroke-width="2" transform="rotate(15 30 92)" />
+                                        <line x1="24" y1="92" x2="36" y2="89" stroke="var(--border)" stroke-width="1.5"
+                                            transform="rotate(15 30 92)" />
+
+                                        <rect x="82" y="88" width="16" height="8" rx="4" fill="var(--white)"
+                                            stroke="var(--border)" stroke-width="2" transform="rotate(-15 90 92)" />
+                                        <line x1="84" y1="89" x2="96" y2="92" stroke="var(--border)" stroke-width="1.5"
+                                            transform="rotate(-15 90 92)" />
+                                    </g>
+
+                                    <!-- Main Body/Hoodie -->
+                                    <path d="M35,50 C35,35 85,35 85,50 L90,85 L30,85 Z" fill="var(--yellow)"
+                                        stroke="var(--border)" stroke-width="2" stroke-linejoin="round" />
+                                    <!-- Hoodie Pocket/Detail -->
+                                    <path d="M40,75 L80,75 L75,85 L45,85 Z" fill="#e5c337" stroke="var(--border)"
+                                        stroke-width="2" stroke-linejoin="round" />
+                                    <!-- Drawstrings -->
+                                    <path d="M52,48 Q50,55 52,62" fill="none" stroke="var(--border)" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <path d="M68,48 Q70,55 68,62" fill="none" stroke="var(--border)" stroke-width="2"
+                                        stroke-linecap="round" />
+
+                                    <!-- Head Group (Bobbing to music) -->
+                                    <g class="char-head-group">
+                                        <!-- Neck -->
+                                        <rect x="54" y="36" width="12" height="8" fill="#fcdbb5" stroke="var(--border)"
+                                            stroke-width="2" />
+                                        <!-- Huge Headphones Bottom Band -->
+                                        <path d="M40,25 Q60,5 80,25" fill="none" stroke="var(--border)"
+                                            stroke-width="5" />
+
+                                        <!-- Head Box -->
+                                        <rect x="42" y="10" width="36" height="30" rx="4" fill="#fcdbb5"
+                                            stroke="var(--border)" stroke-width="2" />
+
+                                        <!-- Hair/Beanie -->
+                                        <rect x="38" y="2" width="44" height="14" rx="3" fill="var(--pink)"
+                                            stroke="var(--border)" stroke-width="2" />
+                                        <rect x="50" y="-4" width="20" height="8" rx="2" fill="var(--cyan)"
+                                            stroke="var(--border)" stroke-width="2" />
+
+                                        <!-- Earmuffs -->
+                                        <rect x="36" y="14" width="10" height="20" rx="3" fill="var(--white)"
+                                            stroke="var(--border)" stroke-width="2" />
+                                        <rect x="74" y="14" width="10" height="20" rx="3" fill="var(--white)"
+                                            stroke="var(--border)" stroke-width="2" />
+                                        <line x1="38" y1="24" x2="44" y2="24" stroke="var(--border)"
+                                            stroke-width="1.5" />
+                                        <line x1="76" y1="24" x2="82" y2="24" stroke="var(--border)"
+                                            stroke-width="1.5" />
+
+                                        <!-- Eyes -->
+                                        <rect x="50" y="22" width="6" height="8" fill="var(--border)"
+                                            class="char-eye" />
+                                        <rect x="64" y="22" width="6" height="8" fill="var(--border)"
+                                            class="char-eye" />
+
+                                        <!-- Giant Nerd Glasses -->
+                                        <rect x="44" y="18" width="16" height="14" rx="2" fill="none"
+                                            stroke="var(--border)" stroke-width="2.5" />
+                                        <rect x="60" y="18" width="16" height="14" rx="2" fill="none"
+                                            stroke="var(--border)" stroke-width="2.5" />
+
+                                        <!-- Mouth / Concentration line -->
+                                        <path d="M55,34 Q60,36 65,34" fill="none" stroke="var(--border)"
+                                            stroke-width="2" stroke-linecap="round" />
+                                    </g>
+
+                                    <!-- Foreground Layer (Laptop & Arms) -->
+
+                                    <!-- Laptop Screen (Angled towards us) -->
+                                    <g>
+                                        <!-- Bezel/Lid -->
+                                        <path d="M30,80 L80,80 L72,45 L38,45 Z" fill="var(--white)"
+                                            stroke="var(--border)" stroke-width="2" stroke-linejoin="round" />
+                                        <!-- Screen inner -->
+                                        <g clip-path="url(#screenClip)">
+                                            <clipPath id="screenClip">
+                                                <path d="M35,76 L75,76 L68,49 L42,49 Z" />
+                                            </clipPath>
+                                            <path d="M35,76 L75,76 L68,49 L42,49 Z" fill="#1a1a1a"
+                                                stroke="var(--border)" stroke-width="1.5" />
+                                            <!-- Scrolling Code inside clipping path -->
+                                            <g class="char-code-lines">
+                                                <line x1="45" y1="52" x2="65" y2="52" stroke="var(--cyan)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+                                                <line x1="44" y1="55" x2="55" y2="55" stroke="var(--pink)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+                                                <line x1="43" y1="58" x2="67" y2="58" stroke="var(--yellow)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+                                                <line x1="42" y1="61" x2="60" y2="61" stroke="var(--accent)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+                                                <!-- Loop duplicate lines below -->
+                                                <line x1="41" y1="64" x2="63" y2="64" stroke="var(--cyan)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+                                                <line x1="40" y1="67" x2="52" y2="67" stroke="var(--pink)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+                                                <line x1="39" y1="70" x2="68" y2="70" stroke="var(--yellow)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+                                                <line x1="38" y1="73" x2="55" y2="73" stroke="var(--accent)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+
+                                                <line x1="45" y1="76" x2="65" y2="76" stroke="var(--cyan)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+                                                <line x1="44" y1="79" x2="55" y2="79" stroke="var(--pink)"
+                                                    stroke-width="1.5" stroke-linecap="round" />
+                                            </g>
+                                        </g>
+                                    </g>
+
+                                    <!-- Laptop Base/Keyboard Deck -->
+                                    <polygon points="25,80 85,80 95,88 15,88" fill="#a0a0a0" stroke="var(--border)"
+                                        stroke-width="2" stroke-linejoin="round" />
+                                    <!-- Keyboard area -->
+                                    <polygon points="32,82 78,82 85,85 25,85" fill="#1a1a1a" />
+                                    <!-- Trackpad -->
+                                    <polygon points="50,86 60,86 62,87 48,87" fill="#606060" />
+
+                                    <!-- Left Arm (Typing) -->
+                                    <g class="char-arm-l" style="transform-origin: 35px 65px;">
+                                        <!-- Sleeve -->
+                                        <path d="M35,50 Q10,65 30,85" fill="none" stroke="var(--border)"
+                                            stroke-width="14" stroke-linecap="round" />
+                                        <path d="M35,50 Q10,65 30,85" fill="none" stroke="var(--cyan)" stroke-width="10"
+                                            stroke-linecap="round" />
+                                        <!-- Hand -->
+                                        <circle cx="34" cy="85" r="5" fill="#fcdbb5" stroke="var(--border)"
+                                            stroke-width="2" />
+                                    </g>
+
+                                    <!-- Right Arm (Typing) -->
+                                    <g class="char-arm-r" style="transform-origin: 85px 65px;">
+                                        <!-- Sleeve -->
+                                        <path d="M85,50 Q110,65 80,85" fill="none" stroke="var(--border)"
+                                            stroke-width="14" stroke-linecap="round" />
+                                        <path d="M85,50 Q110,65 80,85" fill="none" stroke="var(--pink)"
+                                            stroke-width="10" stroke-linecap="round" />
+                                        <!-- Hand -->
+                                        <circle cx="76" cy="85" r="5" fill="#fcdbb5" stroke="var(--border)"
+                                            stroke-width="2" />
+                                    </g>
+
+                                    <!-- Mouse -->
+                                    <rect x="98" y="81" width="10" height="6" rx="3" fill="var(--white)"
+                                        stroke="var(--border)" stroke-width="2" />
+                                    <path d="M98,84 Q108,70 120,70" fill="none" stroke="var(--border)"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-dasharray="2,2" />
+
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+
+            <section class="section" id="contact">
+                <h2 class="section-title" data-i18n="sec-contact">HUBUNGI SAYA</h2>
+                <p class="contact-intro" data-i18n="contact-intro">Mari berkolaborasi dalam proyek data dan analisis</p>
+                <div class="contact-grid">
+                    <a href="mailto:naufal.zamani28@gmail.com" class="contact-card">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://wa.me/6287859130568" target="_blank" class="contact-card">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="https://medium.com/@Naufal_Muhamma/" target="_blank" class="contact-card">
+                        <i class="fab fa-medium"></i>
+                        <span>Medium Blog</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/m-naufal-zamani-412335/" target="_blank" class="contact-card">
+                        <i class="fab fa-linkedin-in"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+        </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-compact">
+                <div class="footer-main">
+                    <div class="footer-brand-compact">
+                        <strong>M. NAUFAL ZAMANI</strong>
+                        <span><span data-i18n="deco-elec">Statistika & Data Analysis</span> - <span
+                                data-i18n="deco-udayana">Universitas Islam Indonesia</span></span>
+                    </div>
+                    <div class="footer-nav-compact" style="display: flex; gap: 20px; font-size: 1.2rem;">
+                        <a href="#hero" title="Home"><i class="fas fa-home"></i></a>
+                        <a href="#about" title="About"><i class="fas fa-user"></i></a>
+                        <a href="#experience" title="Experience"><i class="fas fa-briefcase"></i></a>
+                        <a href="#skills" title="Skills"><i class="fas fa-laptop-code"></i></a>
+                    </div>
+                    <div class="footer-social-compact">
+                        <a href="mailto:naufal.zamani28@gmail.com" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                        <a href="https://wa.me/6287859130568" target="_blank" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://medium.com/@Naufal_Muhamma/" target="_blank" title="Medium">
+                            <i class="fab fa-medium"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/m-naufal-zamani-412335/" target="_blank" title="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-bottom-compact">
+                    <span data-i18n="footer-text">&copy; 2026 M. Naufal Zamani. Dibuat dengan semangat & dedikasi.</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Always start at top of page on reload
+        if ('scrollRestoration' in history) {
+            history.scrollRestoration = 'manual';
+        }
+        window.scrollTo(0, 0);
+
+        // Loading Screen
+        window.addEventListener('load', () => {
+            const loader = document.querySelector('.loader-overlay');
+            setTimeout(() => {
+                loader.classList.add('hidden');
+            }, 2000); // Hide after 2 seconds to allow full welcome animation
+        });
+
+        // Hero Photo Tilt on Scroll
+        let photoTilted = false;
+        const heroPhoto = document.querySelector('.hero-photo');
+
+        window.addEventListener('scroll', () => {
+            if (!photoTilted && window.scrollY > 5) {
+                heroPhoto.classList.add('tilted');
+                photoTilted = true;
+            }
+        });
+
+        // Hero Photo Hover - Reset to starting position
+        heroPhoto.addEventListener('mouseenter', () => {
+            heroPhoto.classList.remove('tilted');
+        });
+
+        heroPhoto.addEventListener('mouseleave', () => {
+            if (photoTilted) {
+                heroPhoto.classList.add('tilted');
+            }
+        });
+
+        // Falling SVG - Only terminal (top-right)
+        let terminalFallen = false;
+        const decoTerminal = document.querySelector('.deco-terminal');
+        const heroContent = document.querySelector('.hero-content');
+
+        function calculateFallDistance() {
+            const heroContentRect = heroContent.getBoundingClientRect();
+            const heroContentBottom = heroContentRect.bottom;
+            const terminalRect = decoTerminal.getBoundingClientRect();
+            const terminalFall = Math.max(0, heroContentBottom - terminalRect.bottom - 50);
+            decoTerminal.style.setProperty('--fall-distance', `${terminalFall}px`);
+        }
+
+        calculateFallDistance();
+        window.addEventListener('resize', calculateFallDistance);
+
+        window.addEventListener('scroll', () => {
+            if (!terminalFallen && window.scrollY > 5) {
+                decoTerminal.classList.add('falling');
+                terminalFallen = true;
+            }
+        });
+
+        // Paper Tear Gap Parallax Effect
+        const pageGap = document.querySelector('.page-gap');
+        const paperTearBottom = document.querySelector('.paper-tear-bottom');
+        const paperTearBottomBgGray = document.querySelector('.paper-tear-bottom svg path[fill="#d0d0d0"]');
+        const paperTearBottomBgWhite = document.querySelector('.paper-tear-bottom svg path[fill="#ffffff"]');
+        const tearTapeSticker = document.querySelector('.tear-tape-sticker');
+        const minGapHeight = -30;
+
+        function updateTapePosition() {
+            if (paperTearBottom && tearTapeSticker) {
+                const rect = paperTearBottom.getBoundingClientRect();
+                tearTapeSticker.style.setProperty('--tape-position', `${rect.top}px`);
+            }
+        }
+
+        function updateGapParallax() {
+            if (!pageGap || !paperTearBottom) return;
+
+            const isMobile = window.innerWidth <= 768;
+
+            // Skip animation on mobile
+            if (isMobile) return;
+
+            const scrollY = window.scrollY;
+            const initialGapHeight = 300;
+            const scrollStart = 100;
+            const scrollRange = 200;
+            const stickerDelay = 30;
+            const stickerStart = scrollStart + scrollRange + stickerDelay;
+            const stickerRange = 60;
+
+            updateTapePosition();
+
+            if (scrollY <= scrollStart) {
+                pageGap.style.setProperty('height', initialGapHeight + 'px', 'important');
+                paperTearBottom.style.setProperty('margin-top', '0px', 'important');
+                if (paperTearBottomBgGray) paperTearBottomBgGray.style.opacity = '1';
+                if (tearTapeSticker) {
+                    tearTapeSticker.style.transform = 'rotate(-8deg) translateY(-40px) translateZ(30px) rotateX(35deg)';
+                    tearTapeSticker.style.opacity = '0';
+                }
+            } else if (scrollY >= scrollStart && scrollY <= scrollStart + scrollRange) {
+                const progress = (scrollY - scrollStart) / scrollRange;
+                const currentHeight = initialGapHeight - (initialGapHeight - minGapHeight) * progress;
+
+                if (currentHeight >= 0) {
+                    pageGap.style.setProperty('height', currentHeight + 'px', 'important');
+                    paperTearBottom.style.setProperty('margin-top', '0px', 'important');
+                    if (paperTearBottomBgGray) paperTearBottomBgGray.style.opacity = '1';
+                    if (tearTapeSticker) {
+                        tearTapeSticker.style.transform = 'rotate(-8deg) translateY(-100px) translateZ(50px) rotateX(45deg)';
+                        tearTapeSticker.style.opacity = '0';
+                    }
+                } else {
+                    // Negative margin starts - fade background
+                    pageGap.style.setProperty('height', '0px', 'important');
+                    paperTearBottom.style.setProperty('margin-top', currentHeight + 'px', 'important');
+
+                    // Fade based on negative margin progress
+                    const negativePart = Math.abs(minGapHeight);
+                    const negativeProgress = Math.abs(currentHeight) / negativePart;
+                    const opacity = 1 - negativeProgress;
+
+                    if (paperTearBottomBgGray) paperTearBottomBgGray.style.opacity = opacity;
+                    if (tearTapeSticker) {
+                        tearTapeSticker.style.transform = 'rotate(-8deg) translateY(-100px) translateZ(50px) rotateX(45deg)';
+                        tearTapeSticker.style.opacity = '0';
+                    }
+                }
+            } else if (scrollY > stickerStart && scrollY < stickerStart + stickerRange) {
+                // Sticker animation in progress
+                pageGap.style.setProperty('height', '0px', 'important');
+                paperTearBottom.style.setProperty('margin-top', minGapHeight + 'px', 'important');
+                if (paperTearBottomBgGray) paperTearBottomBgGray.style.opacity = '0';
+
+                if (tearTapeSticker) {
+                    const stickerProgress = (scrollY - stickerStart) / stickerRange;
+
+                    // Interpolate transform values based on progress
+                    const translateY = -40 + (40 * stickerProgress);
+                    const translateZ = 30 - (30 * stickerProgress);
+                    const rotateX = 35 - (35 * stickerProgress);
+                    const opacityVal = Math.min(1, Math.max(0, (stickerProgress - 0.35) * 1.54));
+
+                    tearTapeSticker.style.transform = `rotate(-8deg) translateY(${translateY}px) translateZ(${translateZ}px) rotateX(${rotateX}deg)`;
+                    tearTapeSticker.style.opacity = opacityVal;
+                }
+            } else if (scrollY >= stickerStart + stickerRange) {
+                // Sticker fully stuck
+                pageGap.style.setProperty('height', '0px', 'important');
+                paperTearBottom.style.setProperty('margin-top', minGapHeight + 'px', 'important');
+                if (paperTearBottomBgGray) paperTearBottomBgGray.style.opacity = '0';
+                if (tearTapeSticker) {
+                    tearTapeSticker.style.transform = 'rotate(-8deg) translateY(0px) translateZ(0px) rotateX(0deg)';
+                    tearTapeSticker.style.opacity = '1';
+                }
+            } else {
+                // Between gap close and sticker start
+                pageGap.style.setProperty('height', '0px', 'important');
+                paperTearBottom.style.setProperty('margin-top', minGapHeight + 'px', 'important');
+                if (paperTearBottomBgGray) paperTearBottomBgGray.style.opacity = '0';
+                if (tearTapeSticker) {
+                    tearTapeSticker.style.transform = 'rotate(-8deg) translateY(-40px) translateZ(30px) rotateX(35deg)';
+                    tearTapeSticker.style.opacity = '0';
+                }
+            }
+        }
+
+        window.addEventListener('scroll', updateGapParallax);
+        window.addEventListener('resize', updateGapParallax);
+
+        // Initialize all animations with current scroll position
+        requestAnimationFrame(() => {
+            updateGapParallax();
+        });
+
+        // Highlight Parallax Effect
+        const highlights = document.querySelectorAll('.highlight');
+        const highlightData = new Map();
+
+        highlights.forEach((highlight, index) => {
+            const direction = index % 2 === 0 ? 'left' : 'right';
+            highlight.setAttribute('data-direction', direction);
+            highlightData.set(highlight, {
+                hasStarted: false,
+                startScroll: 0,
+                duration: 100,
+                direction: direction
+            });
+        });
+
+        function updateHighlights() {
+            const scrollY = window.scrollY;
+            const windowHeight = window.innerHeight;
+
+            highlights.forEach(highlight => {
+                const rect = highlight.getBoundingClientRect();
+                const elementTop = rect.top + scrollY;
+                const data = highlightData.get(highlight);
+
+                // Start highlighting when element is near top of viewport
+                const triggerPoint = scrollY + windowHeight * 0.8;
+
+                if (!data.hasStarted && triggerPoint >= elementTop) {
+                    data.hasStarted = true;
+                    data.startScroll = scrollY;
+                }
+
+                if (data.hasStarted) {
+                    const progress = Math.min(1, Math.max(0, (scrollY - data.startScroll) / data.duration));
+                    highlight.style.setProperty('--highlight-progress', `${progress * 100}%`);
+                }
+
+                // Reset when scrolling back up past element
+                if (data.hasStarted && scrollY < data.startScroll - 50) {
+                    data.hasStarted = false;
+                    highlight.style.setProperty('--highlight-progress', '0%');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateHighlights);
+        requestAnimationFrame(() => {
+            updateHighlights();
+        });
+
+        // Language Stars Parallax Effect
+        const languageItems = document.querySelectorAll('.language-item');
+        const languageStarsData = new Map();
+
+        languageItems.forEach(item => {
+            const stars = item.querySelectorAll('.language-stars .star');
+            languageStarsData.set(item, {
+                hasStarted: false,
+                startScroll: 0,
+                stars: stars,
+                starDelay: 50
+            });
+        });
+
+        function updateLanguageStars() {
+            const scrollY = window.scrollY;
+            const windowHeight = window.innerHeight;
+
+            languageItems.forEach(item => {
+                const rect = item.getBoundingClientRect();
+                const elementTop = rect.top + scrollY;
+                const data = languageStarsData.get(item);
+
+                const triggerPoint = scrollY + windowHeight * 0.8;
+
+                if (!data.hasStarted && triggerPoint >= elementTop) {
+                    data.hasStarted = true;
+                    data.startScroll = scrollY;
+                }
+
+                if (data.hasStarted) {
+                    const scrollProgress = scrollY - data.startScroll;
+
+                    data.stars.forEach((star, index) => {
+                        const starTrigger = index * data.starDelay;
+                        if (scrollProgress >= starTrigger) {
+                            star.classList.add('visible');
+                        }
+                    });
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateLanguageStars);
+        requestAnimationFrame(() => {
+            updateLanguageStars();
+        });
+
+        // Journey Timeline Book Page Effect
+        const journeyTimeline = document.querySelector('.journey-timeline');
+        const journeyTimelineBack = document.querySelector('.journey-timeline-back');
+        const journeyTimelineData = {
+            hasStarted: false,
+            startScroll: 0,
+            pageRange: 200
+        };
+
+        function updateJourneyTimeline() {
+            if (!journeyTimeline || !journeyTimelineBack) return;
+
+            // Only run animation on desktop
+            if (window.innerWidth < 769) return;
+
+            const scrollY = window.scrollY;
+            const windowHeight = window.innerHeight;
+            const rect = journeyTimeline.getBoundingClientRect();
+            const elementTop = rect.top + scrollY;
+
+            const triggerPoint = scrollY + windowHeight * 0.5;
+
+            if (!journeyTimelineData.hasStarted && triggerPoint >= elementTop) {
+                journeyTimelineData.hasStarted = true;
+                journeyTimelineData.startScroll = scrollY;
+            }
+
+            if (journeyTimelineData.hasStarted) {
+                const progress = Math.min(1, Math.max(0, (scrollY - journeyTimelineData.startScroll) / journeyTimelineData.pageRange));
+
+                // Book left page opening - timeline rotates from back to front
+                const rotateY = 180 - (180 * progress); // 180 -> 0
+
+                // Both rotate together
+                journeyTimeline.style.transform = `rotateY(${rotateY}deg)`;
+                journeyTimelineBack.style.transform = `rotateY(${rotateY}deg)`;
+
+                // Switch z-index at 90 degrees
+                if (rotateY > 95) {
+                    // Map is visible (when book is closed)
+                    journeyTimeline.style.zIndex = '1';
+                    journeyTimelineBack.style.zIndex = '100';
+                } else {
+                    // Timeline content is visible (when book is open)
+                    journeyTimeline.style.zIndex = '100';
+                    journeyTimelineBack.style.zIndex = '1';
+                }
+
+                // Enable scrolling when fully opened
+                if (progress >= 1) {
+                    journeyTimeline.style.overflowY = 'auto';
+                } else {
+                    journeyTimeline.style.overflowY = 'hidden';
+                }
+            } else {
+                // Reset to initial state
+                journeyTimeline.style.transform = 'rotateY(180deg)';
+                journeyTimelineBack.style.transform = 'rotateY(180deg)';
+                journeyTimeline.style.zIndex = '1';
+                journeyTimelineBack.style.zIndex = '100';
+                journeyTimeline.style.overflowY = 'hidden';
+            }
+        }
+
+        window.addEventListener('scroll', updateJourneyTimeline);
+        requestAnimationFrame(() => {
+            updateJourneyTimeline();
+        });
+
+        // Theme Toggle
+        const themeToggle = document.getElementById('theme-toggle');
+        const body = document.body;
+        const icon = themeToggle.querySelector('i');
+
+        // Theme Toggle click listener
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+
+            document.documentElement.setAttribute('data-theme', newTheme);
+            document.body.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateIcon(newTheme);
+        });
+
+        // Initialize icon
+        updateIcon(document.documentElement.getAttribute('data-theme') || 'light');
+
+        // Language Switch Initialization
+        const translations = {
+            id: {
+                "nav-home": "Beranda",
+                "nav-about": "Ringkasan",
+                "nav-experience": "Pengalaman",
+                "nav-skills": "Keahlian",
+                "nav-projects": "Proyek",
+                "nav-contact": "Hubungi Saya!",
+                "hero-greeting": "Halo! 👋",
+                "hero-name": "Saya M. Naufal Zamani.",
+                "hero-desc": "Lulusan Teknik Elektro dari Universitas Udayana dengan minat kuat pada Power/Tegangan Tinggi, Sistem Kontrol, Otomasi, Internet of Things untuk efisiensi energi, dan Pengembangan Web. Sangat antusias untuk belajar dan siap mengembangkan keterampilan teknologi.",
+                "lets-connect": "Mari Terhubung!",
+                "deco-elec": "Statistika & Data Analysis",
+                "deco-udayana": "Universitas Islam Indonesia",
+                "sec-about": "RINGKASAN",
+                "about-p1-1": "Lulusan",
+                "about-p1-h1": "Statistika",
+                "about-p1-2": "dari Universitas Islam Indonesia dengan fokus pada",
+                "about-p1-h2": "analisis risiko dan data geospasial",
+                "about-p1-3": ". Memiliki pengalaman magang di BMKG dan menjadi asisten praktikum QGIS.",
+                "about-p2-1": "Berpengalaman dalam",
+                "about-p2-h1": "pemrosesan dan visualisasi data",
+                "about-p2-2": "menggunakan",
+                "about-p2-h2": "Excel, R, QGIS, dan Python",
+                "about-p2-3": ". Tertarik pada analitik data dan pengambilan keputusan berbasis data. Berkomitmen mengembangkan karier di bidang",
+                "about-p2-h3": "data science dan geospasial analysis",
+                "about-p2-4": "untuk mendukung penelitian dan pengambilan keputusan yang lebih baik.",
+                "sec-experience": "Pengalaman",
+                "timeline-title": "Linimasa Pengalaman",
+                "exp1-title": "Magang MBKM MSIB Batch 6 @ PLN Nusantara Power",
+                "exp1-desc": "Membantu perbaikan sistem kontrol dan instrumentasi di area pembangkitan. Melakukan analisis dan perbaikan sistem Fly Ash serta menangani kerusakan, mengurangi potensi downtime sebesar ±33%. Membuat prototipe deteksi dini kebakaran untuk meningkatkan keselamatan kerja.",
+                "exp2-title": "Desainer Grafis Freelance",
+                "exp2-date": "Des 2022 - Sekarang",
+                "exp2-desc": "Menyediakan layanan desain grafis untuk berbagai kebutuhan visual, seperti poster, presentasi, materi promosi, desain kaos, dan desain logo.",
+                "exp3-title": "Teknisi & Promosi @ Jony Phoncell",
+                "exp3-date": "2018 - 2021",
+                "exp3-desc": "Membuat desain promosi dan mencari smartphone serta paket kuota yang paling sesuai dengan kebutuhan konsumen. Memberikan konsultasi teknis, menganalisis kerusakan, dan memperbaiki smartphone serta laptop pelanggan.",
+                "sec-skills": "KEAHLIAN",
+                "skill-graphic": "Desain Grafis",
+                "skill-web": "Pengembangan Web (Full-Stack)",
+                "sec-projects": "PROYEK",
+                "proj1-desc": "Pengembang Full-Stack. Sistem POS modern berbasis cloud untuk UMKM dengan fitur multi-tenant, otentikasi Firebase, dasbor analitik real-time, integrasi QRIS, Telegram Bot API, dan backup Google Drive. Diterapkan di Railway.",
+                "proj2-title": "Sistem Deteksi Dini Kebakaran",
+                "proj2-desc": "Membangun prototipe detektor kebakaran terintegrasi selama magang di PLN Nusantara Power (Unit Pembangkit Nagan Raya, Aceh) sebagai upaya peningkatan Keselamatan dan Kesehatan Kerja (K3) di lingkungan kerja.",
+                "capstone-label": "Proyek Akhir (Skripsi)",
+                "capstone-title": "Perancangan Sistem Monitoring Otomatis Peralatan Penerangan Jalan (APJ) Berbasis Internet of Things (IoT) untuk meningkatkan efisiensi energi pada Jalan Bukit Dharma Raya Jimbaran.",
+                "capstone-desc": "Proyek Skripsi Universitas Udayana.",
+                "sec-education": "PENDIDIKAN",
+                "edu1-degree": "S1 Teknik Elektro",
+                "edu1-gpa": "IPK: 3.69",
+                "edu2-major": "Jurusan IPA",
+                "badge-power": "Sistem Tenaga",
+                "badge-micro": "Mikrokontroler",
+                "badge-iot": "Internet Of Things",
+                "badge-troubleshoot": "Troubleshooting",
+                "badge-web": "Web Development",
+                "badge-graphic": "Desain Grafis",
+                "badge-control": "Sistem Kontrol",
+                "badge-auto": "Otomasi",
+                "tag-power": "Sistem Tenaga Listrik",
+                "tag-protection": "Proteksi Sistem Tenaga",
+                "tag-hv": "Tegangan Tinggi",
+                "tag-control": "Sistem Kontrol & Instrumen",
+                "tag-sensor": "Sensor & Aktuator",
+                "tag-monitor": "Monitoring Otomatis",
+                "tag-logo": "Desain Logo & Poster",
+                "tag-merch": "Desain Merchandise",
+                "tag-present": "Presentasi Klinis/Teknis",
+                "tag-promo": "Materi Promosi",
+                "tag-hse": "Keselamatan Kerja & K3",
+                "tag-inst": "Instrumentasi Listrik",
+                "sec-onduty": "SEDANG BERTUGAS",
+                "sec-contact": "HUBUNGI SAYA",
+                "contact-intro": "Mari membangun sesuatu yang luar biasa bersama",
+                "footer-text": "© 2026 M. Naufal Zamani. Dibuat dengan semangat & matcha.",
+                "loader-label": "Ke Portofolio Saya"
+            },
+            en: {
+                "nav-home": "Home",
+                "nav-about": "Summary",
+                "nav-experience": "Experience",
+                "nav-skills": "Skills",
+                "nav-projects": "Projects",
+                "nav-contact": "Contact Me!",
+                "hero-greeting": "Hello! 👋",
+                "hero-name": "I'm M. Naufal Zamani.",
+                "hero-desc": "Electrical Engineering fresh graduate from Udayana University with a strong interest in Power/High Voltage, Control Systems, Automation, Internet of Things for energy efficiency, and Web Development. Highly eager to learn and ready to develop technological skills.",
+                "lets-connect": "Lets Connect!",
+                "deco-elec": "Electrical Engineering",
+                "deco-udayana": "Udayana University",
+                "sec-about": "SUMMARY",
+                "about-p1-1": "Fresh graduate in",
+                "about-p1-h1": "Electrical Engineering",
+                "about-p1-2": "majoring in Power/High Voltage. Experienced as an intern at",
+                "about-p1-h2": "PLN Nusantara Power",
+                "about-p1-3": "focusing on control systems and instruments, specifically maintenance in the power generation sector.",
+                "about-p2-1": "Developed undergraduate thesis and Capstone Project regarding",
+                "about-p2-h1": "IoT solutions",
+                "about-p2-2": "for energy efficiency in smart street lighting systems. Interested in",
+                "about-p2-h2": "power systems, automation, and control systems",
+                "about-p2-3": ", as well as technology development such as IoT and web applications. Committed to developing a career in",
+                "about-p2-h3": "power systems, automation, IoT, and web development",
+                "about-p2-4": "to support energy efficiency and innovative technological solutions.",
+                "sec-experience": "Experience",
+                "timeline-title": "Experience Timeline",
+                "exp1-title": "MBKM MSIB Batch 6 Intern @ PLN Nusantara Power",
+                "exp1-desc": "Assisted in repairing control systems and instruments in the generation area. Conducted analysis and repairs on the Fly Ash system and handled its breakdowns, reducing potential downtime by ±33%. Created an early fire detection prototype to improve occupational safety.",
+                "exp2-title": "Freelance Graphic Designer",
+                "exp2-date": "Dec 2022 - Present",
+                "exp2-desc": "Provided graphic design services for various visual needs, such as posters, presentations, promotional materials, t-shirt designs, and logo designs.",
+                "exp3-title": "Technician & Promotion @ Jony Phoncell",
+                "exp3-date": "2018 - 2021",
+                "exp3-desc": "Created promotional designs and searched for smartphones and quota packages most suitable for consumer needs. Provided technical consultation, analyzed damages, and repaired customer smartphones and laptops.",
+                "sec-skills": "SKILLS",
+                "skill-graphic": "Graphic Design",
+                "skill-web": "Web Development (Full-Stack)",
+                "sec-projects": "PROJECTS",
+                "proj1-desc": "Full-Stack Developer. Cloud-based modern POS system for MSMEs with multi-tenant features, Firebase authentication, real-time analytics dashboard, QRIS integration, Telegram Bot API, and Google Drive backup. Deployed on Railway.",
+                "proj2-title": "Early Fire Detection System",
+                "proj2-desc": "Built an integrated fire detector prototype during an internship at PLN Nusantara Power (Nagan Raya Generation Unit, Aceh) as an effort to improve Occupational Health and Safety (OHS) in the working environment.",
+                "capstone-label": "Capstone Project (Undergraduate Thesis)",
+                "capstone-title": "Design of an Automatic Monitoring System for Street Lighting Equipment (APJ) based on Internet of Things (IoT) to improve energy efficiency on Jalan Bukit Dharma Raya Jimbaran.",
+                "capstone-desc": "Udayana University Thesis Project.",
+                "sec-education": "EDUCATION",
+                "edu1-degree": "Bachelor's Degree in Electrical Engineering",
+                "edu1-gpa": "GPA: 3.69",
+                "edu2-major": "Science Major",
+                "badge-power": "Power Systems",
+                "badge-micro": "Microcontroller",
+                "badge-iot": "Internet Of Things",
+                "badge-troubleshoot": "Troubleshooting",
+                "badge-web": "Web Development",
+                "badge-graphic": "Graphic Design",
+                "badge-control": "Control Systems",
+                "badge-auto": "Automation",
+                "tag-power": "Electrical Power Systems",
+                "tag-protection": "Power System Protection",
+                "tag-hv": "High Voltage",
+                "tag-control": "Control & Instrumentation Systems",
+                "tag-sensor": "Sensors & Actuators",
+                "tag-monitor": "Automated Monitoring",
+                "tag-logo": "Logo & Poster Design",
+                "tag-merch": "Desain Merchandise",
+                "tag-present": "Clinical/Technical Presentations",
+                "tag-promo": "Materi Promosi",
+                "tag-hse": "Health, Safety, & Environment (HSE)",
+                "tag-inst": "Electrical Instrumentation",
+                "sec-onduty": "ON DUTY",
+                "sec-contact": "GET IN TOUCH",
+                "contact-intro": "Let's build something amazing together",
+                "footer-text": "© 2026 M. Naufal Zamani. Crafted with passion & matcha.",
+                "loader-label": "To my Portfolio"
+            }
+        };
+
+        const setLanguage = (lang) => {
+            const langToggleBtn = document.getElementById('lang-toggle');
+            if (langToggleBtn) {
+                const langIdBtnLocal = langToggleBtn.querySelector('.lang-id');
+                const langEnBtnLocal = langToggleBtn.querySelector('.lang-en');
+
+                // Update active state on buttons
+                if (lang === 'id') {
+                    if (langIdBtnLocal) langIdBtnLocal.classList.add('active');
+                    if (langEnBtnLocal) langEnBtnLocal.classList.remove('active');
+                } else {
+                    if (langEnBtnLocal) langEnBtnLocal.classList.add('active');
+                    if (langIdBtnLocal) langIdBtnLocal.classList.remove('active');
+                }
+            }
+
+            // Translate all elements
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerText = translations[lang][key];
+                }
+            });
+
+            // Save preference
+            localStorage.setItem('portfolio_language', lang);
+            document.documentElement.lang = lang;
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const langToggleBtn = document.getElementById('lang-toggle');
+            if (langToggleBtn) {
+                const localLangIdBtn = langToggleBtn.querySelector('.lang-id');
+                const localLangEnBtn = langToggleBtn.querySelector('.lang-en');
+
+                // Initialize language
+                const savedLang = localStorage.getItem('portfolio_language') || 'id';
+                setLanguage(savedLang);
+
+                // Toggle Event Listeners
+                if (localLangIdBtn) {
+                    localLangIdBtn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        if (localStorage.getItem('portfolio_language') !== 'id') {
+                            setLanguage('id');
+                        }
+                    });
+                }
+
+                if (localLangEnBtn) {
+                    localLangEnBtn.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        if (localStorage.getItem('portfolio_language') !== 'en') {
+                            setLanguage('en');
+                        }
+                    });
+                }
+            }
+        });
+
+        themeToggle.addEventListener('click', () => {
+            const theme = body.getAttribute('data-theme');
+            const newTheme = theme === 'light' ? 'dark' : 'light';
+
+            body.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateIcon(newTheme);
+        });
+
+        function updateIcon(theme) {
+            if (theme === 'dark') {
+                icon.classList.remove('fa-moon');
+                icon.classList.add('fa-sun');
+            } else {
+                icon.classList.remove('fa-sun');
+                icon.classList.add('fa-moon');
+            }
+        }
+
+        // Smooth Scroll for Navigation
+        document.querySelectorAll('.nav-link, .nav-cta').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const targetId = link.getAttribute('href');
+                if (targetId === '#') return;
+
+                const targetSection = document.querySelector(targetId);
+                if (targetSection) {
+                    let elementPosition = targetSection.getBoundingClientRect().top;
+
+                    // Specific adjustment for About Me / Ringkasan section to show the paper tear
+                    if (targetId === '#about') {
+                        const paperTear = document.querySelector('.paper-tear-top');
+                        if (paperTear) {
+                            elementPosition = paperTear.getBoundingClientRect().top;
+                        }
+                    }
+
+                    // Calculate dynamic layout shift caused by gap parallax
+                    let layoutShift = 0;
+                    if (targetId !== '#hero') {
+                        const pageGap = document.querySelector('.page-gap');
+                        const paperTearBottom = document.querySelector('.paper-tear-bottom');
+                        if (pageGap && paperTearBottom) {
+                            const style = window.getComputedStyle(paperTearBottom);
+                            const marginTop = parseFloat(style.marginTop) || 0;
+                            const currentGapSize = pageGap.offsetHeight + marginTop;
+                            const minGapHeight = -30; // From updateGapParallax logic
+                            layoutShift = currentGapSize - minGapHeight;
+                        }
+                    }
+
+                    // Account for the fixed navbar height (approx 100px)
+                    const headerOffset = 100;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset - layoutShift;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: "smooth"
+                    });
+                }
+            });
+        });
+
+        // Smart Navbar Scroll
+        const navbar = document.querySelector('.navbar');
+        let lastScroll = 0;
+
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+
+            // Smart hide/show navbar
+            if (currentScroll > lastScroll && currentScroll > 100) {
+                // Scrolling down & past threshold - hide navbar
+                navbar.classList.add('navbar-hidden');
+            } else if (currentScroll < lastScroll) {
+                // Scrolling up - show navbar
+                navbar.classList.remove('navbar-hidden');
+            }
+
+            // Active link highlighting
+            const sections = document.querySelectorAll('section[id]');
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.offsetHeight;
+                const sectionId = section.getAttribute('id');
+
+                if (currentScroll >= sectionTop && currentScroll < sectionTop + sectionHeight) {
+                    document.querySelectorAll('.nav-link').forEach(link => {
+                        link.classList.remove('active');
+                        if (link.getAttribute('href') === `#${sectionId}`) {
+                            link.classList.add('active');
+                        }
+                    });
+                }
+            });
+
+            lastScroll = currentScroll;
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.section, .timeline-item, .skill-box').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Matrix Typing Effect for Hero Greeting
+        const greetingElement = document.getElementById('hero-greeting');
+        const finalText = 'Selamat Datang 👋';
+        const chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*';
+
+        function matrixTypingEffect() {
+            let iterations = 0;
+            const interval = setInterval(() => {
+                greetingElement.textContent = finalText
+                    .split('')
+                    .map((char, index) => {
+                        if (index < iterations) {
+                            return finalText[index];
+                        }
+                        if (char === ' ' || char === '👋') {
+                            return char;
+                        }
+                        return chars[Math.floor(Math.random() * chars.length)];
+                    })
+                    .join('');
+
+                if (iterations >= finalText.length) {
+                    clearInterval(interval);
+                }
+
+                iterations += 1 / 3;
+            }, 50);
+        }
+
+        // Start the effect after a short delay
+        setTimeout(matrixTypingEffect, 500);
+
+        // Journey Map with Leaflet
+        const initialView = { center: [-0.7893, 113.9213], zoom: 5 }; // Indonesia center
+
+        const map = L.map('journey-map', {
+            center: initialView.center,
+            zoom: initialView.zoom,
+            scrollWheelZoom: false,
+            zoomControl: true
+        });
+
+        L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/NatGeo_World_Map/MapServer/tile/{z}/{y}/{x}', {
+            attribution: 'Tiles &copy; Esri &mdash; National Geographic, Esri, DeLorme, NAVTEQ, UNEP-WCMC, USGS, NASA, ESA, METI, NRCAN, GEBCO, NOAA, iPC',
+            maxZoom: 16
+        }).addTo(map);
+
+        // Add custom home button control
+        L.Control.Home = L.Control.extend({
+            onAdd: function (map) {
+                const container = L.DomUtil.create('div', 'leaflet-bar leaflet-control leaflet-control-home');
+                const link = L.DomUtil.create('a', '', container);
+                link.href = '#';
+                link.title = 'Reset map view';
+                link.innerHTML = '<i class="fas fa-home"></i>';
+
+                L.DomEvent.on(link, 'click', function (e) {
+                    e.preventDefault();
+                    map.setView(initialView.center, initialView.zoom);
+                });
+
+                return container;
+            }
+        });
+
+        new L.Control.Home({ position: 'topright' }).addTo(map);
+
+        // Group locations by region
+        const locations = [
+            {
+                coords: [4.1481, 96.2238],
+                country: 'Aceh',
+                companies: [
+                    {
+                        city: 'Nagan Raya',
+                        company: 'BMKG',
+                        period: 'Feb 2024 - Juni 2024',
+                        role: 'Mahasiswa Magang MBKM MSIB Batch 6'
+                    }
+                ]
+            },
+            {
+                coords: [-8.7963, 115.1764],
+                country: 'Bali',
+                companies: [
+                    {
+                        city: 'Jimbaran',
+                        company: 'Universitas Udayana',
+                        period: '2021 - 2025',
+                        role: 'S1 Teknik Elektro / Capstone Project'
+                    },
+                    {
+                        city: 'Remote',
+                        company: 'Freelance Desain Grafis',
+                        period: 'Des 2022 - Sekarang',
+                        role: 'Desainer Grafis'
+                    }
+                ]
+            },
+            {
+                coords: [-8.5833, 116.1167],
+                country: 'Lombok',
+                companies: [
+                    {
+                        city: 'Aikmel',
+                        company: 'Jony Phoncell',
+                        period: '2018 - 2021',
+                        role: 'Teknisi & Promosi'
+                    }
+                ]
+            }
+        ];
+
+        // Store markers by region (country field acts as region identifier here)
+        const markers = {};
+
+        // Add custom neo-brutalist markers
+        locations.forEach(location => {
+            const isCurrent = location.country === 'Bali'; // Mark Bali as current location
+            const markerIcon = L.divIcon({
+                className: isCurrent ? 'neo-marker neo-marker-current' : 'neo-marker',
+                html: `
+                    <div class="neo-marker-label ${isCurrent ? 'neo-marker-label-current' : ''}">${location.country}</div>
+                    <div class="neo-marker-pin ${isCurrent ? 'neo-marker-pin-current' : ''}"></div>
+                `,
+                iconSize: isCurrent ? [35, 35] : [30, 30],
+                iconAnchor: isCurrent ? [17.5, 50] : [15, 45],
+                popupAnchor: [0, isCurrent ? -50 : -45]
+            });
+
+            // Build popup content with all companies for this country
+            let popupContent = `<div class="map-popup">`;
+            popupContent += `<div class="map-popup-country">${location.country}</div>`;
+
+            location.companies.forEach((company, index) => {
+                if (index > 0) popupContent += `<div class="map-popup-divider"></div>`;
+                popupContent += `
+                    <div class="map-popup-company">
+                        <strong>${company.company}</strong>
+                        <span>${company.role}</span>
+                        <small>${company.city}</small>
+                        <small>${company.period}</small>
+                    </div>
+                `;
+            });
+
+            popupContent += `</div>`;
+
+            const marker = L.marker(location.coords, { icon: markerIcon }).addTo(map);
+            marker.bindPopup(popupContent);
+
+            // Store marker by country
+            markers[location.country] = marker;
+        });
+
+        // Add click handlers to timeline items
+        document.querySelectorAll('.timeline-item-flat').forEach(item => {
+            item.addEventListener('click', () => {
+                const country = item.getAttribute('data-country');
+                const marker = markers[country];
+                if (marker) {
+                    map.setView(marker.getLatLng(), 6, {
+                        animate: true,
+                        duration: 1
+                    });
+                    setTimeout(() => {
+                        marker.openPopup();
+                    }, 500);
+                }
+            });
+        });
+
+        // Progress Bar Functionality
+        const progressBarFill = document.querySelector('.progress-bar-fill');
+        const checkpoints = document.querySelectorAll('.checkpoint');
+
+        // Checkpoint click handlers
+        checkpoints.forEach(checkpoint => {
+            checkpoint.addEventListener('click', () => {
+                const sectionId = checkpoint.getAttribute('data-section');
+                const section = document.getElementById(sectionId);
+                if (section) {
+                    section.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+
+        // Hand element
+        const progressHand = document.getElementById('progress-hand');
+        let lastScrollY = window.scrollY;
+        let scrollStopTimer = null;
+
+        function updateProgressBar() {
+            const windowHeight = window.innerHeight;
+            const documentHeight = document.documentElement.scrollHeight - windowHeight;
+            const scrolled = window.scrollY;
+            const progress = documentHeight > 0 ? (scrolled / documentHeight) * 100 : 0;
+
+            // Fill dari atas penuh ke bawah penuh
+            const containerRect = progressBarFill.parentElement.getBoundingClientRect();
+            const fillHeight = (progress / 100) * containerRect.height;
+            progressBarFill.style.height = fillHeight + 'px';
+
+            // Posisikan hand di ujung fill
+            progressHand.style.top = fillHeight + 'px';
+
+            // Dot aktif jika fill sudah melewati tengah dot tersebut
+            const dots = [...checkpoints].map(c => c.querySelector('.checkpoint-dot')).filter(Boolean);
+            dots.forEach((dot, i) => {
+                const dotRect = dot.getBoundingClientRect();
+                const dotMidY = dotRect.top + dotRect.height / 2 - containerRect.top;
+                if (fillHeight >= dotMidY) {
+                    checkpoints[i].classList.add('active');
+                } else {
+                    checkpoints[i].classList.remove('active');
+                }
+            });
+        }
+
+        function onScroll() {
+            const currentY = window.scrollY;
+            const goingDown = currentY > lastScrollY;
+            lastScrollY = currentY;
+
+            // Tampilkan tangan + ubah ikon & animasi
+            progressHand.classList.add('visible');
+            progressHand.classList.remove('drawing', 'erasing');
+
+            if (goingDown) {
+                progressHand.innerHTML = '<i class="fas fa-pen"></i>';
+                progressHand.classList.add('drawing');
+            } else {
+                progressHand.innerHTML = '<i class="fas fa-eraser"></i>';
+                progressHand.classList.add('erasing');
+            }
+
+            updateProgressBar();
+
+            // Sembunyikan tangan setelah berhenti scroll 600ms
+            clearTimeout(scrollStopTimer);
+            scrollStopTimer = setTimeout(() => {
+                progressHand.classList.remove('visible', 'drawing', 'erasing');
+            }, 600);
+        }
+
+        window.addEventListener('scroll', onScroll);
+        window.addEventListener('resize', updateProgressBar);
+        updateProgressBar();
+
+    </script>
+</body>
+
+</html>
